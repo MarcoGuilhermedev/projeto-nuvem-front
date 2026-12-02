@@ -1,4 +1,4 @@
-const API_URL = 'http://localhost:3000';
+const API_URL = 'http://3.88.143.27:3000';
 
 const productList = document.querySelector('#products');
 const addProductForm = document.querySelector('#add-product-form');
