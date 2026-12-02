@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -5,12 +6,12 @@
 body {
   margin: 0;
   font-family: 'Segoe UI', Arial, sans-serif;
-  background: #f4f6fb;
-  color: #1f2937;
+  background: #f1f5f9;
+  color: #1e293b;
 }
 
 header {
-  background: linear-gradient(135deg, #3ecf8e, #1f9d6b);
+  background: linear-gradient(135deg, #172554, #2563eb);
   color: white;
   text-align: center;
   padding: 32px 16px;
@@ -38,7 +39,7 @@ main {
   background: white;
   border-radius: 12px;
   padding: 20px;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 2px 8px rgba(23, 37, 84, 0.09);
 }
 
 .card.wide {
@@ -52,35 +53,36 @@ main {
 h2 {
   margin-top: 0;
   font-size: 1.2rem;
+  color: #172554;
 }
 
 label {
   display: block;
   font-size: 0.9rem;
   margin-bottom: 4px;
-  color: #4b5563;
+  color: #475569;
 }
 
 input {
   width: 100%;
   padding: 10px;
   margin-bottom: 12px;
-  border: 1px solid #d1d5db;
+  border: 1px solid #cbd5e1;
   border-radius: 8px;
   font-size: 1rem;
 }
 
 input:focus {
   outline: none;
-  border-color: #3ecf8e;
+  border-color: #2563eb;
 }
 
 input[readonly] {
-  background: #f3f4f6;
+  background: #f1f5f9;
 }
 
 button {
-  background: #3ecf8e;
+  background: #2563eb;
   color: white;
   border: none;
   border-radius: 8px;
@@ -91,19 +93,19 @@ button {
 }
 
 button:hover {
-  background: #2fb87b;
+  background: #1d4ed8;
 }
 
 button.secondary {
-  background: #9ca3af;
+  background: #64748b;
 }
 
 button.danger {
-  background: #ef4444;
+  background: #dc2626;
 }
 
 button.danger:hover {
-  background: #dc2626;
+  background: #b91c1c;
 }
 
 table {
@@ -115,14 +117,14 @@ th,
 td {
   text-align: left;
   padding: 10px;
-  border-bottom: 1px solid #e5e7eb;
+  border-bottom: 1px solid #e2e8f0;
 }
 
 th {
-  background: #f9fafb;
+  background: #eaf0f9;
   font-size: 0.85rem;
   text-transform: uppercase;
-  color: #6b7280;
+  color: #334155;
 }
 
 #search-result p {
